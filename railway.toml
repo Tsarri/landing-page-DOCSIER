@@ -3,6 +3,6 @@ builder = "RAILPACK"
 buildCommand = "npm install && npm run build"
 
 [deploy]
-startCommand = "npx serve dist --listen $PORT"
+startCommand = "npx serve dist -s --listen $PORT"
 healthcheckPath = "/"
 healthcheckTimeout = 60
