@@ -41,8 +41,7 @@ const Auth = () => {
           setLoading(false);
           return;
         }
-        // Token goes in the fragment so it never reaches servers, logs or Referer headers
-        window.location.href = `${appUrl}#token=${encodeURIComponent(session.access_token)}`;
+        window.location.href = `${appUrl}#token=${encodeURIComponent(session.access_token)}&refresh=${encodeURIComponent(session.refresh_token)}`;
       } else {
         // Fallback if no session
         navigate("/");
